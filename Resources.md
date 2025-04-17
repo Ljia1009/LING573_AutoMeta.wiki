@@ -13,7 +13,7 @@
 
 * Models
 > 1. Pegasus: https://huggingface.co/docs/transformers/en/model_doc/pegasus
-> 2. https://huggingface.co/facebook/bart-large-cnn
+> 2. BART-Large-CNN: https://huggingface.co/facebook/bart-large-cnn
 
 * Computing Resources
 > 1. Hyak: https://depts.washington.edu/uwrcc/
