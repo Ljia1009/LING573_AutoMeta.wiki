@@ -4,6 +4,12 @@
 
 * Dataset
 > 1. ORSUM: https://drive.google.com/drive/folders/14CXIUZWwPkoUQxVDcN8NLVOaYjwcPc-q
+> 2. Potential datasets on opinions summarization:
+> > > 
+<img width="1063" alt="截屏2025-04-17 下午12 32 30" src="https://github.com/user-attachments/assets/aaece021-dcf1-4e37-a0b7-c9c48db59b11" />
+
+
+
 
 * Models
 > 1. Pegasus: https://huggingface.co/docs/transformers/en/model_doc/pegasus
