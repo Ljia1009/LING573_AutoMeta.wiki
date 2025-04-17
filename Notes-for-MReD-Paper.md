@@ -39,3 +39,10 @@
   * Generic: obtaining generic sentences from the training data from either the meta-review references (i.e., target) or the input
 reviews (i.e., source)
 
+* Setting
+  * Filtered to 6,693 source-target pairs, randomly split into train, validation, and test by 8:1:1.
+  * Output evaluated against the reference with F1 scores of ROUGE1, ROUGE2, and ROUGE-L.
+  * k equal to the number of labels in the control sequence for extractive baselines, with sent-ctrl, and same k for the generic baselines.
+  * Load the pretrained bart-large-cnn model and fine-tune on MReD, single V100 GPUs, batch size 1, target_length 20 to 400, source truncation lengths 1024, 2048, and 3072 tokens, learning rate 5e-5, Adam optimizer with momentum 0.9, 0.999 without warm-up steps or weight decay, seed 0, train for 3 epochs with gradient accumulation step of 1, decoding beam size of 4 and length penalty of 2.
+
+
