@@ -16,5 +16,8 @@
 > 2. BART-Large-CNN: https://huggingface.co/facebook/bart-large-cnn
 > 3. OLMo (by UW): https://huggingface.co/allenai/OLMo-2-0325-32B
 
+* Evaluation
+> 1. UniEval: https://github.com/maszhongming/UniEval | https://aclanthology.org/2022.emnlp-main.131.pdf
+
 * Computing Resources
 > 1. Hyak: https://depts.washington.edu/uwrcc/
