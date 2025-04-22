@@ -22,3 +22,6 @@
 
 * Computing Resources
 > 1. Hyak: https://depts.washington.edu/uwrcc/
+
+* Meeting Notes
+https://docs.google.com/document/d/1EZAKzX6zAWyt4mgyHifwWLkL98gXtQ6bHctQtBOc2VE/edit?usp=sharing
