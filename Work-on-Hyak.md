@@ -1,13 +1,13 @@
 Hyak doc: https://hyak.uw.edu/docs/
 
 * To access:
-> ssh you_uw_id@klone.hyak.uw.edu \
+> ssh you_uw_id@klone.hyak.uw.edu
 
-> 1 \
+> 1
 
-> finished duo \
+> finished duo
 
-> to your home dir (only 10G storage, avoid storing here) \
+> to your home dir (only 10G storage, avoid storing here)
 
 
 * Working Directory:
