@@ -18,6 +18,8 @@
 * Useful commands:
 > hyakalloc (see the computing resource), sbatch (submit job), salloc (create interactive mode, needed if you want to 'work' on cluster)
 
+> squeue -u your_uw_id (check all your submitted jobs)
+
 * Submit job:
 > interactive job:
 >> hyakalloc (to see your group and computing resource)
