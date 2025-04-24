@@ -30,6 +30,6 @@ Hyak doc: https://hyak.uw.edu/docs/
 > then, sbatch code-server.job, you will receive an job number, then cat code-server.job.jobnumber
 > open another terminal, following the command shown in code-server.job.jobnumber
 > to end the vscode connection session
-> ![截屏2025-04-24 下午12 56 36](https://github.com/user-attachments/assets/099dc7cd-0de1-48ac-b19c-86cee2150566)
+> [截屏2025-04-24 下午12 56 36](https://github.com/user-attachments/assets/099dc7cd-0de1-48ac-b19c-86cee2150566)
 
 
