@@ -11,7 +11,7 @@ Hyak doc: https://hyak.uw.edu/docs/
 
 
 * Working Directory:
-> cd /gscratch/stf\n
+> cd /gscratch/stf<br />
 > mkdir here\n
 > this would be your working directory\n
 
