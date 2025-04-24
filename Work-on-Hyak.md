@@ -18,7 +18,7 @@ Hyak doc: https://hyak.uw.edu/docs/
 > official guideline: https://hyak.uw.edu/docs/tools/vsc-code-server
 > cd to your working directory (and) home dir
 > ln -s /mmfs1/sw/containers/code-server/code-server_4.89.0-39.sif code-server_4.89.0-39.sif
-> # Now you can use the code-server container from your directory 
+> Now you can use the code-server container from your directory 
 > wget https://hyak.uw.edu/files/code-server.job
 > Edit the job script (code-server.job) using nano or vim, you will find lines below:
 > #SBATCH --partition=ckpt # update this line by the partition you want to use, can leave it without change
