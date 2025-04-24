@@ -1,5 +1,3 @@
-export HUGGINGFACE_HUB_CACHE="/gscratch/stf/jiamu/hf_cache" doc: https://hyak.uw.edu/docs/
-
 * To access:
 > ssh you_uw_id@klone.hyak.uw.edu
 
