@@ -1,10 +1,14 @@
 Hyak doc: https://hyak.uw.edu/docs/
 
 * To access:
-> ssh you_uw_id@klone.hyak.uw.edu\n
-> 1\n
-> finished duo\n
-> to your home dir (only 10G storage, avoid storing here)\n
+> ssh you_uw_id@klone.hyak.uw.edu \
+
+> 1 \
+
+> finished duo \
+
+> to your home dir (only 10G storage, avoid storing here) \
+
 
 * Working Directory:
 > cd /gscratch/stf\n
