@@ -57,4 +57,14 @@ Hyak doc: https://hyak.uw.edu/docs/
 > to end the vscode connection session<br />
 >> ![截屏2025-04-24 下午12 56 36](https://github.com/user-attachments/assets/099dc7cd-0de1-48ac-b19c-86cee2150566)
 
+* Conda Env:
+> official guideline: https://hyak.uw.edu/docs/tools/python
+
+> better change to interactive first
+
+> download miniconda3
+>> wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+> install miniconda3 to your home directory (no, change to your working dir)
+>> bash Miniconda3-latest-Linux-x86_64.sh -p path_to_working_dir/miniconda3
+
 
