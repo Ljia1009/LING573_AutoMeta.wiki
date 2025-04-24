@@ -68,4 +68,16 @@ Hyak doc: https://hyak.uw.edu/docs/
 > install miniconda3 to your home directory (no, change to your working dir)
 >> bash Miniconda3-latest-Linux-x86_64.sh -p path_to_working_dir/miniconda3
 
+> configure
+>> conda init bash
+
+> Then you can use conda
+
+* Storage issues:
+
+> After installing conda and creating envs, you might find your home dir loaded with cache (could not happen to you, just in case), which is not good and we want all cache to be stored in your working dir
+
+> follow this: https://hyak.uw.edu/blog/conda-disk-storage/
+
+
 
