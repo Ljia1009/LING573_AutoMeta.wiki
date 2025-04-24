@@ -21,11 +21,11 @@ Hyak doc: https://hyak.uw.edu/docs/
 > Now you can use the code-server container from your directory 
 > wget https://hyak.uw.edu/files/code-server.job
 > Edit the job script (code-server.job) using nano or vim, you will find lines below:
-> #SBATCH --partition=ckpt # update this line by the partition you want to use, can leave it without change
-> #SBATCH --time=02:00:00 # update this line to change time limit, recommend setting it to be very high
-> # Set home destination for code-server session
+> \#SBATCH --partition=ckpt # update this line by the partition you want to use, can leave it without change
+> \#SBATCH --time=02:00:00 # update this line to change time limit, recommend setting it to be very high
+> \# Set home destination for code-server session
 > CODER_HOME="/gscratch/scrubbed/UWNetID" # update this line to /gscratch/stf/your_name
-> # Provide container file
+> \# Provide container file
 > CODER_SIF="code-server_4.89.0-39.sif" # update this line if needed (no need if you follow this)
 > then, sbatch code-server.job, you will receive an job number, then cat code-server.job.jobnumber
 > open another terminal, following the command shown in code-server.job.jobnumber
