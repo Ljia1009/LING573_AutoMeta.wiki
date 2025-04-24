@@ -64,6 +64,7 @@ Hyak doc: https://hyak.uw.edu/docs/
 
 > download miniconda3
 >> wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+
 > install miniconda3 to your home directory (no, change to your working dir)
 >> bash Miniconda3-latest-Linux-x86_64.sh -p path_to_working_dir/miniconda3
 
