@@ -1,4 +1,4 @@
-Hyak doc: https://hyak.uw.edu/docs/
+export HUGGINGFACE_HUB_CACHE="/gscratch/stf/jiamu/hf_cache" doc: https://hyak.uw.edu/docs/
 
 * To access:
 > ssh you_uw_id@klone.hyak.uw.edu
@@ -76,8 +76,23 @@ Hyak doc: https://hyak.uw.edu/docs/
 * Storage issues:
 
 > After installing conda and creating envs, you might find your home dir loaded with cache (could not happen to you, just in case), which is not good and we want all cache to be stored in your working dir
+>> follow this: https://hyak.uw.edu/blog/conda-disk-storage/
 
-> follow this: https://hyak.uw.edu/blog/conda-disk-storage/
+> Also, for pip, similar issue could happen:
+>> also on the above website
+
+> For libraries like huggingface, and maybe others, they can download models at home dir, which we should change:
+
+>> \# Add this line to your ~/.bashrc file:
+
+>>> export HUGGINGFACE_HUB_CACHE="/gscratch/stf/your_name/hf_cache"
+
+>> Then, cd /gscratch/stf/your_name
+>> mkdir hf_cache
+
+>> Within your Slurm Job Script:
+>>> add this: export HUGGINGFACE_HUB_CACHE="/gscratch/stf/your_name/hf_cache"
+
 
 
 
