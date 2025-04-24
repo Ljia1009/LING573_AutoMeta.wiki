@@ -18,7 +18,19 @@ Hyak doc: https://hyak.uw.edu/docs/
 > this would be your working directory
 
 * Useful commands:
-> hyakalloc (see the computing resource), sbatch (submit work), salloc (create interactive mode, needed if you want to 'work' on cluster)
+> hyakalloc (see the computing resource), sbatch (submit job), salloc (create interactive mode, needed if you want to 'work' on cluster)
+
+* Submit job:
+> interactive job:
+>> hyakalloc (to see your group and computing resource)
+
+>> salloc -A account(stf) -p ckpt-all(change to the partition you want) -N 1 -c 4 --mem=10G(change) --time=2:30:00(change)
+
+>> or salloc -p <partition_name>-int -A <group_name> --time=<time> --mem=<size>G
+
+> batch job:
+>> ![截屏2025-04-24 下午1 13 13](https://github.com/user-attachments/assets/d3e31e18-b276-4a19-9d52-bdfc31cf30ee)
+
 
 * If you work on VsCode: they ban remote-ssh. For other IDEs, probably the same. You may need to use code-server (my method) to use VsCode, but only for editing, since it would be run in a container. Other operations should be done in a separate terminal. To do so:
 
