@@ -17,12 +17,12 @@ paper: https://arxiv.org/pdf/1910.12840
 
 ### SummaC
 SummaC utilizes sentence-level natural language inference models to detect inconsistencies in the generated text. By evaluating the logical entailment between sentences, it helps identify contradictions and ensures the coherence of the generated content.​
+They introduce a new approach for inconsistency detection based on the aggregation of sentence-level entailment scores for each pair of input document and summary sentences. There are two model variants that differ in the way they aggregate sentence-level scores into a single score. SUMMAC_ZS performs zero-shot aggregation by combining sentence-level scores using max and mean operators. SUMMAC_Conv is a trained model consisting of a single learned convolution layer compiling the distribution of entailment scores of all document sentences into a single score. SUMMAC_ZS is directly interpretable, while **SUMMAC_Conv** generally performs better.
 
 site: https://github.com/tingofurro/summac
 
 ### DiscoScore
-DiscoScore is a discourse-level evaluation metric that assesses text coherence using BERT embeddings. It models discourse coherence from different perspectives, driven by Centering theory, and has been shown to correlate strongly with human ratings of coherence and factual consistency. 
-
+DiscoScore is a discourse-level evaluation metric that assesses text coherence using BERT embeddings. It models discourse coherence from different perspectives, driven by Centering theory, and has been shown to correlate strongly with human ratings of coherence and factual consistency. There are two variants of DiscoScore, FocusDiff and SentGraph. With regard to discourse metrics, RC, LC, Entity Graph and Lexical Chain are considered. Also two focus choices were considered, noun (NN) and semantic entity (Entity). RC and LC that use discourse features outperform most of non-discourse metrics and coherence models (i.e., Entity and Lexical Graph) without the access to source texts and references, but they are worse than both DS-FOCUS and DS-SENT. When evaluating on SUMMEval, DS-FOCUS performs better than DS-SENT and DS-Focus (NN) outperforms DS-Focus (Entity).
 site: https://github.com/AIPHES/DiscoScore
 
 ## Future Directions
