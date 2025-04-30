@@ -41,7 +41,7 @@
   * Low percentage of comprehensive reviews: gap in coverage and thoroughness, may affect the performance and reliability
 of trained models.
 
-# 5 Prompting method: Checklist-guided Iterative Introspection
+# 5 Prompting Method: Checklist-guided Iterative Introspection
   * Break the task into multiple steps, consistently requesting evidence for each.
   * A checklist-guided self-feedback mechanism using self-feedback derived from questions in a predefined checklist
   * Initial Run generates a draft in four steps: 
@@ -62,8 +62,19 @@ of trained models.
   * Task evaluation should be multifaceted and beyond n-gram similarity
     * current ones inadequate
   * Proposed comprehensive evaluation framework combines standard evaluation metrics with LLM-based evaluation metrics
-
+  * Standard metrics in NLG:
+    * relevance: ROUGE-L (longest common subsequence), BERTScore (contextualized embeddings)
+    * factual consistency: FACTCC (target claim consistent with source facts), SummaC (sentence-level inference models for inconsistency detection)
+    * semantic coherence: DiscoScore (6 BERT-based model on discourse coherence averaged )
+  * LLM-based Metrics
+    * Supplementary measures with reference-free LLM-based metrics
+    * Key aspects: 
+      * Discussion Involvement: strengths and weaknesses, agreements and disagreements amongst reviewers
+      * Opinion Faithfulness: whether the meta-review contradicts reviewers’ opinions
+      * Decision Consistency: whether the meta-review accurately reflects the final decision
+  * G-EVAL, GPTLikert: high correlation with human-based judgments
 
 # 7 Experiments
 
 # 8 Conclusions, Future Work, Limitations
+
