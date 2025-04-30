@@ -59,6 +59,9 @@ of trained models.
     * provides a general solution for employing LLMs as black boxes in complex text generation tasks
 
 # 6 Evaluation
+  * Task evaluation should be multifaceted and beyond n-gram similarity
+    * current ones inadequate
+  * Proposed comprehensive evaluation framework combines standard evaluation metrics with LLM-based evaluation metrics
 
 
 # 7 Experiments
