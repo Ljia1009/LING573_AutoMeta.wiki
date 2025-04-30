@@ -93,4 +93,8 @@ of trained models.
     * More self-refinement iterations cause the model to forget the initial instructions for opinion extraction and discussion
 
 # 8 Conclusions, Future Work, Limitations
+* Human-written summaries do not always satisfy the criteria of an ideal meta-review
+* The combination of task decomposition and iterative self-refinement shows promise
+* Future extensions: incorporation of author rebuttals into the input, effective and efficient hallucination detection tool
+
 
