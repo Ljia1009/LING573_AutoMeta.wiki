@@ -8,11 +8,6 @@
   * Controversies
   * Consensuses
   * Decision making
-* ORSUM dataset
-  * Open-sourced paper and meta-reviews from OpenReview
-  * 15,062 meta-reviews and 57,536 reviews from 47 conference venues
-  * Large-scale real-world data, enabling applications of supervised abstractive summarization methods and more fine-grained textual analysis
-  * Structured content, including ratings on presence of agreements/disagreements, strengths/weaknesses, and multi-turn discussions, will benefit related tasks.
 * Distinct challenges
   * Decision Consistency
   * Discussion Involvement
@@ -36,5 +31,25 @@
     * Summarizing the paper’s key strengths and weaknesses
     * Explicitly evaluating whether the strengths surpass the weaknesses
 
-# 4 Dataset
+# 4 Dataset: ORSUM
+* Collection
+  * Open-sourced paper and human written meta-reviews from OpenReview
+  * 15,062 meta-reviews and 57,536 reviews from 47 conference venues
+    * Excluded papers with meta-reviews shorter than 20 tokens and comments by non-official reviewers
+   * train/validation/test split: 9,890/549/550
+  * URL, title, abstract, decision, meta-review from the area chair, and reviews from individual reviewers
+* Comparison
+  * Higher percentage of novel 4-grams indicates greater abstractiveness
+  * Lower Normalized Inverse of Diversity signifies lower redundancy, indicating that many reviews address distinct aspects
+* Composition Analysis [ngaeghy: the reasoning of this section doesn't make much sense]
+  * Meta-reviews assessed by human on discussion involvement: advantages/disadvantages, agreements/disagreements.
+  * Low percentage of comprehensive reviews: gap in coverage and thoroughness, may affect the performance and reliability
+of trained models.
 
+# 5 Prompting method: Checklist-guided Iterative Introspection
+
+# 6 Evaluation
+
+# 7 Experiments
+
+# 8 Conclusions, Future Work, Limitations
