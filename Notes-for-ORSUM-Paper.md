@@ -72,9 +72,25 @@ of trained models.
       * Discussion Involvement: strengths and weaknesses, agreements and disagreements amongst reviewers
       * Opinion Faithfulness: whether the meta-review contradicts reviewers’ opinions
       * Decision Consistency: whether the meta-review accurately reflects the final decision
-  * G-EVAL, GPTLikert: high correlation with human-based judgments
+    * G-EVAL, GPTLikert: high correlation with human-based judgments
 
 # 7 Experiments
+* Automatic Evaluation:
+  * Reference-based metrics biased towards the reference
+  * LLM-based metrics favor specific dimensions given in their prompts
+  * Human meta-reviews in the dataset scored among the lowest in all categories
+* Human Evaluation
+  * Informativeness, Soundness, Self-Consistency, and Faithfulness
+  * Prompting-based method exhibits less hallucination due to the evidence requirements
+  * Hallucinations in LLMs more likely with consensuses and controversies
+* General observations from case study
+  * Hallucination alleviated with CGI2 as it's constantly asked for evidence
+  * Redundant summary sentences by CGI2
+  * No recommendations and discussion from the vanilla prompting baseline, not understanding the complex task requirement
+  * Iterative refinement sometimes improves the concreteness of opinion discussion
+  * 2 problems with iterative refinements
+    * Suggestions provided by LLM usually generic and less useful for further refinement
+    * More self-refinement iterations cause the model to forget the initial instructions for opinion extraction and discussion
 
 # 8 Conclusions, Future Work, Limitations
 
