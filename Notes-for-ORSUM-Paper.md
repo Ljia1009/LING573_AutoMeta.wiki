@@ -4,13 +4,8 @@
   * Multiple viewpoints may coexist and no single opinion dominates
 * Most abstractive product opinion summarization datasets are synthetic
   * Redundant cut-and-paste extracts built by combining extracted snippets or by sampling
-* Scientific meta-reviews
-  * Controversies
-  * Consensuses
-  * Decision making
-* Distinct challenges
-  * Decision Consistency
-  * Discussion Involvement
+* Scientific meta-reviews: controversies, consensuses, decision making
+* Distinct challenges: decision consistency, discussion involvement
 * Proposed prompting method: Checklist-guided Iterative Introspection
 * Proposed evaluation framework: reference-free LLM-based metrics on key quality aspects of meta-reviews
 
@@ -47,8 +42,24 @@
 of trained models.
 
 # 5 Prompting method: Checklist-guided Iterative Introspection
+  * Break the task into multiple steps, consistently requesting evidence for each.
+  * A checklist-guided self-feedback mechanism using self-feedback derived from questions in a predefined checklist
+  * Initial Run generates a draft in four steps: 
+    * (1) prompt to extract and rank opinions, while including sentiment, aspect, and evidence; each review truncated to 300 tokens
+    * (2) prompt to list the most important advantages and disadvantages, their evidence, and their reviewers
+    * (3) prompt to list the consensuses and controversies, their evidence, and their reviewers
+    * (4) given the acceptance/rejection decision, prompt to write a metareview based on information from steps (1)–(3)
+  * Iterative Run: iteratively poses questions, obtains self-feedback, requests further refinement
+    * select an assessment question from a pre-constructed list of questions, covering the four most crucial aspects of meta-reviews
+      * checklist can be expanded and adapted to other complex text generation tasks
+      * collect the refinement suggestions, use as prompts to generate a revised version of the meta-review
+      * checklist questions posed sequentially in one iterative run, number of iterations as a hyper-parameter
+  * Benefits:
+    * eliminates the need for external scoring functions that demand training data or human annotations
+    * provides a general solution for employing LLMs as black boxes in complex text generation tasks
 
 # 6 Evaluation
+
 
 # 7 Experiments
 
