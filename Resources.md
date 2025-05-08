@@ -1,6 +1,7 @@
 * Papers
 > 1. ORSUM: https://arxiv.org/abs/2305.14647
 > 2. MRED: https://aclanthology.org/2022.findings-acl.198/
+> 3. Survey on Controllable Text Summarization: https://aclanthology.org/2024.findings-acl.93/
 
 * Dataset
 > 1. ORSUM: https://drive.google.com/drive/folders/14CXIUZWwPkoUQxVDcN8NLVOaYjwcPc-q
