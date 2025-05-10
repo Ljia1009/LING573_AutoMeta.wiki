@@ -16,127 +16,80 @@ The CTS task is defined as creating summaries that adhere to specific user-drive
 # Overview of Existing Datasets for CTS 
 The survey provides a comprehensive overview of datasets used in controllable summarization research. 
 ​
-Generic datasets like CNN-DailyMail and DUC are commonly used, but they lack specific annotations for evaluating CAs. 
+- Generic datasets like CNN-DailyMail and DUC are commonly used, but they lack specific annotations for evaluating CAs. 
+- Derived datasets are created using heuristics from generic datasets, while human-annotated datasets provide more targeted evaluation opportunities. 
 ​
-Derived datasets are created using heuristics from generic datasets, while human-annotated datasets provide more targeted evaluation opportunities. 
-​
-Approaches to Achieve Controllable Summarization 
-​
-
+# Approaches to Achieve Controllable Summarization 
 Various methodologies are employed to achieve controllable summarization across different attributes. 
 ​
-
-Length control methods include adding length as a learnable parameter in the encoder or decoder. 
+- Length control methods include adding length as a learnable parameter in the encoder or decoder. 
+- Style control focuses on generating user-specific summaries by adjusting tone, readability, and emotional modulation. 
+​- Coverage management involves regulating the granularity of information in the summary. 
 ​
-Style control focuses on generating user-specific summaries by adjusting tone, readability, and emotional modulation. 
-​
-Coverage management involves regulating the granularity of information in the summary. 
-​
-Evaluation Metrics for Summarization 
-​
-
+# Evaluation Metrics for Summarization 
 The survey discusses both automatic and human evaluation metrics used to assess the quality of generated summaries. 
-​
 
-Automatic metrics include n-gram-based (e.g., ROUGE, BLEU) and language-model-based evaluations using pre-trained models. 
+- Automatic metrics include n-gram-based (e.g., ROUGE, BLEU) and language-model-based evaluations using pre-trained models. 
+- Human evaluation assesses properties like truthfulness, relevance, fluency, and readability, often using binary or rank-based scoring mechanisms. 
 ​
-Human evaluation assesses properties like truthfulness, relevance, fluency, and readability, often using binary or rank-based scoring mechanisms. 
-​
-Future Directions and Research Gaps 
-​
-
+# Future Directions and Research Gaps 
 The survey identifies limitations in current approaches and suggests potential future research trajectories. 
-​
 
-There is a need for more specialized datasets to evaluate specific controllable attributes effectively. 
-​
-Future research should address the challenges of generating diverse and coherent summaries while maintaining user-specific control.
-Generic vs Specialized Benchmarks in CTS 
-​
+- There is a need for more specialized datasets to evaluate specific controllable attributes effectively. 
+- Future research should address the challenges of generating diverse and coherent summaries while maintaining user-specific control.
 
-The evaluation of controllable text summarization (CTS) often relies on generic news summarization datasets, which may not accurately reflect real-world applications. 
-​ Specialized datasets tailored to specific controllable attributes (CAs) are essential for assessing the robustness and performance of CTS systems effectively. 
+# Generic vs Specialized Benchmarks in CTS 
+The evaluation of controllable text summarization (CTS) often relies on generic news summarization datasets, which may not accurately reflect real-world applications. Specialized datasets tailored to specific controllable attributes (CAs) are essential for assessing the robustness and performance of CTS systems effectively. 
 ​
-
-Over 75% of CTS works utilize or modify generic news summarization datasets. 
+- Over 75% of CTS works utilize or modify generic news summarization datasets. 
+- Only seven out of ten categories have CA-specific datasets available. 
+- Evaluations are often limited to specific domains, such as news, restricting the assessment of model robustness. 
 ​
-Only seven out of ten categories have CA-specific datasets available. 
-​
-Evaluations are often limited to specific domains, such as news, restricting the assessment of model robustness. 
-​
-Standardization of Evaluation Metrics 
-​
-
+# Standardization of Evaluation Metrics 
 The lack of standardized metrics for evaluating CA-specific summaries complicates fair comparisons across different studies. Establishing uniform evaluation metrics could enhance the assessment of CTS models. 
 ​
+- Varying metrics across studies lead to challenges in comparing models. 
+- Standardizing CA-specific evaluation metrics is proposed as a solution. 
 
-Varying metrics across studies lead to challenges in comparing models. 
-​
-Standardizing CA-specific evaluation metrics is proposed as a solution. 
-​
-Importance of Explainability in CTS 
-​
+# Importance of Explainability in CTS 
+Understanding the decision-making process within CTS systems is crucial for users, especially in sensitive domains like legal and medical fields. Current CTS efforts often overlook explainability, which can be improved through suitable methodologies. 
 
-Understanding the decision-making process within CTS systems is crucial for users, especially in sensitive domains like legal and medical fields. 
-​ Current CTS efforts often overlook explainability, which can be improved through suitable methodologies. 
-​
+- Explainability is vital for user comprehension of summary generation. 
+- Existing CTS efforts lack emphasis on explainability aspects. 
 
-Explainability is vital for user comprehension of summary generation. 
+# Multilingual, Multi-modal, and Code-mixed CTS Challenges 
+Current research on CTS predominantly focuses on English, with limited studies in other languages or contexts. The exploration of multi-modal and multi-document settings remains largely unaddressed, presenting unique challenges and research opportunities. 
 ​
-Existing CTS efforts lack emphasis on explainability aspects. 
-​
-Multilingual, Multi-modal, and Code-mixed CTS Challenges 
-​
+- Only one study addresses CTS in a Japanese context. 
+- Multilingual and code-mixed approaches are largely unexplored.
 
-Current research on CTS predominantly focuses on English, with limited studies in other languages or contexts. 
-​ The exploration of multi-modal and multi-document settings remains largely unaddressed, presenting unique challenges and research opportunities. 
-​
+# Multi-CA Control in CTS Research
+While some studies have explored multi-attribute controllable summarization, the focus has primarily been on combinations of length and entity attributes. ​ Future research should consider other important combinations of control attributes. ​
 
-Only one study addresses CTS in a Japanese context. 
-​
-Multilingual and code-mixed approaches are largely unexplored.
-Multi-CA Control in CTS Research
+- Few works perform multi-attribute controllable summarization. ​
+- There is a need for standardized multi-CA benchmarks for evaluations. ​
 
-While some studies have explored multi-attribute controllable summarization, the focus has primarily been on combinations of length and entity attributes. 
-​ Future research should consider other important combinations of control attributes. 
-​
+# Reproducibility Issues in CTS Studies
+A significant portion of CTS research lacks reproducibility, with 35% of studies not sharing code publicly and 25% not conducting human evaluations. ​ This hinders the scientific community's ability to validate and build upon existing work. ​
 
-Few works perform multi-attribute controllable summarization. 
-​
-There is a need for standardized multi-CA benchmarks for evaluations. 
-​
-Reproducibility Issues in CTS Studies
+- 35% of studies do not share code. ​
+- 25% did not conduct human evaluations; 79% of those did not assess Inter Annotator Agreement (IAA). ​
 
-A significant portion of CTS research lacks reproducibility, with 35% of studies not sharing code publicly and 25% not conducting human evaluations. 
-​ This hinders the scientific community's ability to validate and build upon existing work. 
-​
+# Leveraging Large Language Models in CTS
+The rise of large language models (LLMs) offers new opportunities for enhancing CTS capabilities. ​ LLMs can be fine-tuned for context-specific nuances and serve as substitutes for human evaluators in assessing model performance. ​
 
-35% of studies do not share code. 
-​
-25% did not conduct human evaluations; 79% of those did not assess Inter Annotator Agreement (IAA). 
-​
-Leveraging Large Language Models in CTS
+- LLMs can grasp context-specific nuances without dedicated training sets. ​
+- They can effectively substitute human experts for performance evaluation. ​
 
-The rise of large language models (LLMs) offers new opportunities for enhancing CTS capabilities. 
-​ LLMs can be fine-tuned for context-specific nuances and serve as substitutes for human evaluators in assessing model performance. 
-​
-
-LLMs can grasp context-specific nuances without dedicated training sets. 
-​
-They can effectively substitute human experts for performance evaluation. 
-​
-Comprehensive Survey on Controllable Text Summarization
-
+# Comprehensive Survey on Controllable Text Summarization
 This survey provides an in-depth analysis of controllable text summarization, covering various controllable attributes, existing datasets, models, limitations, and evaluation strategies. It serves as a guide for researchers interested in the field.
 
-The survey includes a detailed classification of controllable attributes.
-It highlights challenges and prospects for future research in CTS.
-Ethical Considerations in CTS Research 
-​
+- The survey includes a detailed classification of controllable attributes.
+- It highlights challenges and prospects for future research in CTS.
 
-The research adheres to ethical standards by ensuring qualitative classification and minimizing bias through independent reviews. A comprehensive set of papers is provided for public scrutiny. 
-​
+# Ethical Considerations in CTS Research ​
+The research adheres to ethical standards by ensuring qualitative classification and minimizing bias through independent reviews. A comprehensive set of papers is provided for public scrutiny. ​
 
-Each paper underwent review by at least three individuals to minimize misclassification. 
-​
-Ethical considerations affirm the commitment to responsible research practices. 
+- Each paper underwent review by at least three individuals to minimize misclassification. ​
+- Ethical considerations affirm the commitment to responsible research practices. ​
+
