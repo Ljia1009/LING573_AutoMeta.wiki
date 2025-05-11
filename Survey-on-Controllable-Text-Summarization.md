@@ -1,25 +1,25 @@
 Controllable Text Summarization (CTS) focuses on generating summaries tailored to specific user needs and criteria, addressing the limitations of generic summarization methods. 
 ​
-# Definition and Categorization of CTS
+# 2 Definition and Categorization of CTS
 The CTS task is defined as creating summaries that adhere to specific user-driven criteria.
 
 - The task involves source documents and target summaries, with controllable attributes guiding the summarization process. 
 - Controllable attributes (CAs) include length, style, coverage, entity, structure, abstractivity, salience, role, diversity, and topic.
 - Each CA is categorized based on shared characteristics and objectives, facilitating a structured approach to summarization. 
 ​
-# Distribution of Research Focus on CAs 
+# 3 Distribution of Research Focus on CAs 
 ​Research attention on various controllable attributes is uneven, with a concentration on length, topic, and style.
 ​
 - Length, topic, and style are the most studied attributes due to easier dataset development and broad application scenarios. 
 - The survey analyzes 61 research papers, categorizing CAs into 10 groups based on their characteristics and objectives. 
 ​
-# Overview of Existing Datasets for CTS 
+# 4 Overview of Existing Datasets for CTS 
 The survey provides a comprehensive overview of datasets used in controllable summarization research. 
 ​
 - Generic datasets like CNN-DailyMail and DUC are commonly used, but they lack specific annotations for evaluating CAs. 
 - Derived datasets are created using heuristics from generic datasets, while human-annotated datasets provide more targeted evaluation opportunities. 
 ​
-# Approaches to Achieve Controllable Summarization 
+# 5 Approaches to Achieve Controllable Summarization 
 Various methodologies are employed to achieve controllable summarization across different attributes. 
 ​
 - Length control methods include adding length as a learnable parameter in the encoder or decoder. 
