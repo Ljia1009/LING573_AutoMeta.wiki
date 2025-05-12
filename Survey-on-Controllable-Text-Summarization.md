@@ -25,7 +25,14 @@ Various methodologies are employed to achieve controllable summarization across 
 - Length control methods include adding length in the input, in the encoder (length context vector, hyperparameter), in the decoder (embedding, parameter, positional encoding, semantic kernels), and loss/reward function.
 - Style control focuses on generating user-specific summaries by adjusting tone, readability, and emotional modulation (reward function, inference style classifier, word unit prediction, gating).
 - Coverage management involves regulating the granularity of information in the summary. 
-​
+​- Entity
+- Structure
+- Abstractivity
+- Salience
+- Role
+- Diversity
+- Topic
+
 # Evaluation Metrics for Summarization 
 The survey discusses both automatic and human evaluation metrics used to assess the quality of generated summaries. 
 
