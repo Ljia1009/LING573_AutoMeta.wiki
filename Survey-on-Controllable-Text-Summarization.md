@@ -27,8 +27,8 @@ Various methodologies are employed to achieve controllable summarization across 
 - Coverage management involves regulating the granularity of information in the summary (summary sketch, event extraction).
 - Entity extraction.
 - Structure adding control sequence to the input; sentence beam-search; predicted argument role; prompt of entity chains.
-- Abstractivity
-- Salience
+- Abstractivity measures the degree of textual novelty between the source text and summary.
+- Salience captures the most important information in a document (text-to-binary sequence learning; keywords identified by TextRank with modified attention; salience in terms of noun phrases using QA signals; two tasks of salient information identification from sentences having the highest self ROUGE score and a question generation system to generate questions whose answers are the salient sentences).
 - Role
 - Diversity
 - Topic
