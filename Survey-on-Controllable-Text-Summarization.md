@@ -22,7 +22,7 @@ The survey provides a comprehensive overview of datasets used in controllable su
 # 5 Approaches to Achieve Controllable Summarization 
 Various methodologies are employed to achieve controllable summarization across different attributes. 
 ​
-- Length control methods include adding length as a learnable parameter in the encoder or decoder. 
+- Length control methods include adding length in the input, in the encoder (length context vector, parameter), in the decoder (embedding), and loss/reward function.
 - Style control focuses on generating user-specific summaries by adjusting tone, readability, and emotional modulation. 
 ​- Coverage management involves regulating the granularity of information in the summary. 
 ​
