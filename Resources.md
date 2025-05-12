@@ -5,8 +5,8 @@
 > 4. [OpinionDigest: A Simple Framework for Opinion Summarization](https://aclanthology.org/2020.acl-main.513.pdf)
 > 5. [Aspect-Controllable Opinion Summarization](https://aclanthology.org/2021.emnlp-main.528.pdf)
 > 6. [Decision-Focused Summarization](https://aclanthology.org/2021.emnlp-main.10.pdf)
-> 7. [PRIMERA: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization](https://aclanthology.org/2022.acl-long.360.pdf)
-> 8. [Proposition-Level Clustering for Multi-Document Summarization](https://aclanthology.org/2022.naacl-main.128.pdf)
+> 7. [PRIMERA: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization](https://paperswithcode.com/paper/primer-pyramid-based-masked-sentence-pre)
+> 8. [Proposition-Level Clustering for Multi-Document Summarization](https://paperswithcode.com/paper/a-proposition-level-clustering-approach-for)
 
 * Dataset
 > 1. ORSUM: https://drive.google.com/drive/folders/14CXIUZWwPkoUQxVDcN8NLVOaYjwcPc-q
