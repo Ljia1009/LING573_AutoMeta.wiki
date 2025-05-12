@@ -2,11 +2,11 @@
 > 1. ORSUM: https://arxiv.org/abs/2305.14647
 > 2. MRED: https://aclanthology.org/2022.findings-acl.198/
 > 3. Survey on Controllable Text Summarization: https://aclanthology.org/2024.findings-acl.93/
-> 4. [OpinionDigest: A Simple Framework for Opinion Summarization](https://aclanthology.org/2020.acl-main.513/)
-> 5. [Aspect-Controllable Opinion Summarization](https://aclanthology.org/2021.emnlp-main.528/)
-> 6. [Decision-Focused Summarization](https://aclanthology.org/2021.emnlp-main.10/)
-> 7. [PRIMERA: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization](https://paperswithcode.com/paper/primer-pyramid-based-masked-sentence-pre)
-> 8. [Proposition-Level Clustering for Multi-Document Summarization](https://paperswithcode.com/paper/a-proposition-level-clustering-approach-for)
+> 4. OpinionDigest: A Simple Framework for Opinion Summarization: https://aclanthology.org/2020.acl-main.513/
+> 5. Aspect-Controllable Opinion Summarization: https://aclanthology.org/2021.emnlp-main.528/
+> 6. Decision-Focused Summarization: https://aclanthology.org/2021.emnlp-main.10/
+> 7. PRIMERA: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization: https://paperswithcode.com/paper/primer-pyramid-based-masked-sentence-pre
+> 8. Proposition-Level Clustering for Multi-Document Summarization: https://paperswithcode.com/paper/a-proposition-level-clustering-approach-for
 
 * Dataset
 > 1. ORSUM: https://drive.google.com/drive/folders/14CXIUZWwPkoUQxVDcN8NLVOaYjwcPc-q
