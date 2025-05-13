@@ -13,7 +13,7 @@ Step 3: summary generation
 - review reconstruction: textualization of the extracted opinion set -> the review
 - summarization: using trained Transformer
 
-**AutoMeta: opinion extraction plus evidence, opinion merging**
+**AutoMeta: opinion extraction (plus evidence?), opinion merging**
 
 # Proposition-Level Clustering
 
