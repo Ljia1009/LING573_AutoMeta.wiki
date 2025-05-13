@@ -17,6 +17,22 @@ Step 3: summary generation
 
 # Proposition-Level Clustering
 
+Clustering from supervised open information extraction (OpenIE)
+
+Step 1: proposition extraction as predicate + arguments via OpenIE
+
+Step 2: filtering with a salience model, from fine-tuned Cross-Document Language Model
+
+Step 3: clustering propositions using SuperPAL, a binary classifier based on paraphrastic similarity
+
+Step 4: ranking with the largest clusters included
+
+Step 5: fusing sentences from each cluster
+- deriving training data from reference using SuperPAL for the aligned summary proposition
+- fine-tuning BART generation model with cluster propositions as input
+
+**AutoMeta: proposition extraction (plus evidence?), more coarse level clustering**
+
 # Decision-Focused
 
 # Aspect-Controllable
