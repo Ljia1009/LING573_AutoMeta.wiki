@@ -13,7 +13,7 @@ Step 3: summary generation
 - review reconstruction: textualization of the extracted opinion set -> the review
 - summarization: using trained Transformer
 
-Auto Evaluation: R1, R2, RL
+Auto Evaluation: R1/R2/RL
 
 **AutoMeta: opinion extraction (plus evidence?), opinion merging**
 
@@ -33,7 +33,7 @@ Step 5: fusing sentences from each cluster
 - deriving training data from reference using SuperPAL for the aligned summary proposition
 - fine-tuning BART generation model with cluster propositions as input
 
-Auto Evaluation: R1, R2, RSU4
+Auto Evaluation: R1/R2/RSU4 F1
 
 **AutoMeta: proposition extraction (plus evidence?), more coarse level clustering**
 
