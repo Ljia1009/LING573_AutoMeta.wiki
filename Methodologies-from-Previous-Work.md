@@ -13,8 +13,15 @@ Auto Eval: accuracy; R1/R2/RL F1
 
 **AutoMeta: sentence level (even combined) extractive summary not ideal**
 
-# A Deep Neural Architecture for Decision-Aware Meta-Review Generation
+# Decision-Aware Multi-Encoder
 
+Component 1: encoder-decoder
+
+Component 2: decision awareness
+
+Component 3: decision prediction
+
+Component 4: loss function
 
 # OPINIONDIGEST Framework
 
