@@ -9,6 +9,7 @@ Step 2: acceptance decision prediction
 
 Step 3: abstractive review generation
 
+**AutoMeta: sentence level (even combined) extractive summary not ideal**
 
 # A Deep Neural Architecture for Decision-Aware Meta-Review Generation
 
@@ -30,7 +31,7 @@ Step 3: summary generation
 
 Auto Evaluation: R1/R2/RL
 
-**AutoMeta: opinion extraction (plus evidence?), opinion merging**
+**AutoMeta: ranking and filtering not needed, texualization to be handled by seq2seq transformers; opinion extraction (plus evidence?), opinion merging**
 
 # ProCluster (Proposition-Level Clustering)
 
@@ -50,7 +51,7 @@ Step 5: fusing sentences from each cluster
 
 Auto Evaluation: R1/R2/RSU4 F1
 
-**AutoMeta: proposition extraction (plus evidence?), more coarse level clustering**
+**AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
 # Decision-Focused
 
