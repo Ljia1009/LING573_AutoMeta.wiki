@@ -16,12 +16,32 @@ Auto Eval: accuracy; R1/R2/RL F1
 # Decision-Aware Multi-Encoder
 
 Component 1: encoder-decoder
+- three encoders, multi-head attention, residual connections, feed-forward
+- one decoder, cross attention parallelly to encoder key-value pair, normalization, feed-forward
+- input sequence r^1_i, r^2_i, r^3_i, to encoder representation z_i consisting of hidden states h_i and key-value pairs kp_i, to output sequence y_i
 
 Component 2: decision awareness
+- concatenate encoder's hidden states h_hat after average pooling passed to fully connected layer, as context of decision in every decoder layer
 
 Component 3: decision prediction
+- hidden states h_hat passed through ReLU, fed to new linear layer for decision prediction y_hat (A/R)
 
 Component 4: loss function
+- Weighted sum of CE loss for decision and generation
+
+Architecture 1: Simple Meta-Review Generator
+- three encoders each with two encoder layers and a decoder of two
+decoder layers
+
+Architecture 2: MRG with Decision at last
+- last hidden states of the decoder for both tasks, one with a linear layer for generation and another separate linear layer combined with dropout and ReLU for decision prediction
+
+Architecture 3: Decision-aware MRG
+- decision prediction from encoders, carrying the decision vector encoded from the encoder-hidden state output to the decoder layer, to provide the context to the generator module
+
+Auto Eval: accuracy; R1/R2/R3/BERTScore/S3/BLEU
+
+**AutoMeta: new transformer model from scratch is over-engineering**
 
 # OPINIONDIGEST Framework
 
