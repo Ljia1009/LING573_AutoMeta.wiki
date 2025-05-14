@@ -2,6 +2,8 @@
 Goal: generating an assistive meta-review, predicting acceptance of a paper
 
 Step 1: extractive draft generation
+- Preprocessing by combining sentences with coreference and connectors, clustering on sentence vectors from tf-isf, and attaching reviewer tags.
+- Generating sentence graph based on cosine similarity for random walk with restart, with added weights for meta-review specific terms and review updates, plus aspect scores.
 
 Step 2: acceptance decision prediction
 
