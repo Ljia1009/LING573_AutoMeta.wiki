@@ -41,7 +41,7 @@ Architecture 3: Decision-aware MRG
 
 Auto Eval: accuracy; R1/R2/R3/BERTScore/S3/BLEU
 
-**AutoMeta: new transformer model from scratch is over-engineering**
+**AutoMeta: new transformer model from scratch (pre-trained with permutation of input reviews???) is over-engineering**
 
 # OPINIONDIGEST Framework
 
