@@ -1,3 +1,16 @@
+# MetaGen
+Goal: generating an assistive meta-review, predicting acceptance of a paper
+
+Step 1: extractive draft generation
+
+Step 2: acceptance decision prediction
+
+Step 3: abstractive review generation
+
+
+# A Deep Neural Architecture for Decision-Aware Meta-Review Generation
+
+
 # OPINIONDIGEST Framework
 
 Opinion set of a review r: `O_r = {(o_i, pol_i, a_i)}` (opinion phrases, polarity, aspect categories)
@@ -17,7 +30,7 @@ Auto Evaluation: R1/R2/RL
 
 **AutoMeta: opinion extraction (plus evidence?), opinion merging**
 
-# Proposition-Level Clustering
+# ProCluster (Proposition-Level Clustering)
 
 Clustering from supervised open information extraction (OpenIE)
 
