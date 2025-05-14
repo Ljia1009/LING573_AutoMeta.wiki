@@ -3,11 +3,13 @@ Goal: generating an assistive meta-review, predicting acceptance of a paper
 
 Step 1: extractive draft generation
 - Preprocessing by combining sentences with coreference and connectors, clustering on sentence vectors from tf-isf, and attaching reviewer tags.
-- Generating sentence graph based on cosine similarity for random walk with restart, with added weights for meta-review specific terms and review updates, plus aspect scores.
+- Generating sentence graph based on cosine similarity for random walk with restart, with added weights for meta-review specific terms and review updates, plus aspect scores
 
 Step 2: acceptance decision prediction using UniLM for label added to the draft for generation
 
-Step 3: abstractive review generation
+Step 3: abstractive review generation using UniLM fine-tuned for seq2seq tasks, with the decision sentences filtered out from the original meta-reviews, also fine-tuned separately for decision prediction
+
+Auto Eval: accuracy; R1/R2/RL F1
 
 **AutoMeta: sentence level (even combined) extractive summary not ideal**
 
@@ -29,7 +31,7 @@ Step 3: summary generation
 - review reconstruction: textualization of the extracted opinion set -> the review
 - summarization: using trained Transformer
 
-Auto Evaluation: R1/R2/RL
+Auto Eval: R1/R2/RL
 
 **AutoMeta: ranking and filtering not needed, texualization to be handled by seq2seq transformers; opinion extraction (plus evidence?), opinion merging**
 
@@ -49,7 +51,7 @@ Step 5: fusing sentences from each cluster
 - deriving training data from reference using SuperPAL for the aligned summary proposition
 - fine-tuning BART generation model with cluster propositions as input
 
-Auto Evaluation: R1/R2/RSU4 F1
+Auto Eval: R1/R2/RSU4 F1
 
 **AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
