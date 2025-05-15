@@ -98,6 +98,10 @@ Desideratum 3: textual non-redundancy
 
 Algorithm: iterative greedy selection with beam search sized 4 to minimize loss function (exposes the design space as a white box)
 
+Decision function: regression model f using Longformer
+
+Model-based explanations: importance score from Integrated Gradients and Attention
+
 Auto Eval:
 
 **AutoMeta: can use f(X_tilde) - f(X) as an evaluation metric for decision faithfulness**
