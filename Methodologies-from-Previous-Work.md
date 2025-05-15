@@ -13,7 +13,7 @@ Auto Eval: accuracy; R1/R2/RL F1
 
 **AutoMeta: sentence level (even combined) extractive summary not ideal**
 
-# Decision-Aware Multi-Encoder (pre-trained Transformer)
+# Decision-Aware Multi-Encoder (trained Transformer)
 
 Component 1: encoder-decoder
 - three encoders, multi-head attention, residual connections, feed-forward
@@ -43,7 +43,7 @@ Auto Eval: accuracy; R1/R2/R3/BERTScore/S3/BLEU
 
 **AutoMeta: new transformer model from scratch (pre-trained with permutation of input reviews???) is over-engineering**
 
-# OPINIONDIGEST Framework
+# OPINIONDIGEST Framework (trained Transformer)
 
 Opinion set of a review r: `O_r = {(o_i, pol_i, a_i)}` (opinion phrases, polarity, aspect categories)
 
@@ -62,7 +62,7 @@ Auto Eval: R1/R2/RL
 
 **AutoMeta: ranking and filtering not needed, texualization to be handled by seq2seq transformers; opinion extraction (plus evidence?), opinion merging**
 
-# ProCluster (Proposition-Level Clustering) 
+# ProCluster: Proposition-Level Clustering (fine-tuned BART)
 
 Clustering from supervised open information extraction (OpenIE)
 
@@ -82,7 +82,7 @@ Auto Eval: R1/R2/RSU4 F1
 
 **AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
-# DecSum (Greedy, with Longformer predictor)
+# DecSum (Greedy, with fine-tuned Longformer predictor)
 Leveraging a supervised decision model for extractive decision-focused summarization
 
 Problem formation: select X_tilde from X to support decision y. Training set {(X_i, y_i)}
