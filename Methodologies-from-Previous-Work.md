@@ -1,4 +1,4 @@
-# MetaGen
+# MetaGen (fine-tuned UniLM)
 Goal: generating an assistive meta-review, predicting acceptance of a paper
 
 Step 1: extractive draft generation
@@ -13,7 +13,7 @@ Auto Eval: accuracy; R1/R2/RL F1
 
 **AutoMeta: sentence level (even combined) extractive summary not ideal**
 
-# Decision-Aware Multi-Encoder
+# Decision-Aware Multi-Encoder (pre-trained Transformer)
 
 Component 1: encoder-decoder
 - three encoders, multi-head attention, residual connections, feed-forward
@@ -62,7 +62,7 @@ Auto Eval: R1/R2/RL
 
 **AutoMeta: ranking and filtering not needed, texualization to be handled by seq2seq transformers; opinion extraction (plus evidence?), opinion merging**
 
-# ProCluster (Proposition-Level Clustering)
+# ProCluster (Proposition-Level Clustering) 
 
 Clustering from supervised open information extraction (OpenIE)
 
@@ -82,7 +82,7 @@ Auto Eval: R1/R2/RSU4 F1
 
 **AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
-# DecSum
+# DecSum (Greedy, with Longformer predictor)
 Leveraging a supervised decision model for extractive decision-focused summarization
 
 Problem formation: select X_tilde from X to support decision y. Training set {(X_i, y_i)}
