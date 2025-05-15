@@ -82,6 +82,13 @@ Auto Eval: R1/R2/RSU4 F1
 
 **AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
-# Decision-Focused
+# DecSum
+Leveraging a supervised decision model for extractive decision-focused summarization
+
+Desiderata: decision faithfulness, decision representativeness, textual non-redundancy
+
+Problem formation: select X_tilde from X to support decision y. Training set {(X_i, y_i)}
+
+
 
 # Aspect-Controllable
