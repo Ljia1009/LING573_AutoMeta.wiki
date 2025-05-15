@@ -85,10 +85,24 @@ Auto Eval: R1/R2/RSU4 F1
 # DecSum
 Leveraging a supervised decision model for extractive decision-focused summarization
 
-Desiderata: decision faithfulness, decision representativeness, textual non-redundancy
-
 Problem formation: select X_tilde from X to support decision y. Training set {(X_i, y_i)}
 
+Desideratum 1: decision faithfulness
+- `L_F(X_tilde, X, f) = log|f(X_tilde) - f(X)|`
 
+Desideratum 2: decision representativeness
+- `L_R(X_tilde, X, f) = log|W(Y_hat_X_tilde, Y_hat_X)|`
+
+Desideratum 3: textual non-redundancy
+- `L_D(X_tilde) = sum(max_x'(cossim(s(x), s(x'))))`
+
+Algorithm:
+```
+k
+```
+
+Auto Eval:
+
+**AutoMeta: can use f(X_tilde) - f(X) as an evaluation metric for decision faithfulness**
 
 # Aspect-Controllable
