@@ -106,5 +106,7 @@ Auto Eval: (f(X_tilde) - f(X))^2, W(Y_hat_X_tilde, Y_hat_X), SUM-QE (BERT-based)
 
 **AutoMeta: can use f(X_tilde) - f(X) as an evaluation metric for decision faithfulness**
 
-# Aspect-Controllable
-Eval: 
+# ACESUM: Aspect-Controllable
+Eval: Sentence-filtering based on maximum cos-sim using BERT encodings representing tokens in review sentences and aspect seeds
+
+**AutoMeta: extraction of aspect through seed words?**
