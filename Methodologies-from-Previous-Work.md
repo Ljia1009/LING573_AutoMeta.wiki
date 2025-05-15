@@ -102,7 +102,7 @@ Decision function: regression model f using Longformer
 
 Model-based explanations: importance score from Integrated Gradients and Attention
 
-Auto Eval:
+Auto Eval: (f(X_tilde) - f(X))^2, W(Y_hat_X_tilde, Y_hat_X), SUM-QE (BERT-based) auto sum eval on 5 aspects: grammaticality, non-redundancy, referential clarity, focus, structure & coherence
 
 **AutoMeta: can use f(X_tilde) - f(X) as an evaluation metric for decision faithfulness**
 
