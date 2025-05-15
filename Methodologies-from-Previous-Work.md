@@ -96,10 +96,7 @@ Desideratum 2: decision representativeness
 Desideratum 3: textual non-redundancy
 - `L_D(X_tilde) = sum(max_x'(cossim(s(x), s(x'))))`
 
-Algorithm:
-```
-k
-```
+Algorithm: iterative greedy selection with beam search sized 4 to minimize loss function (exposes the design space as a white box)
 
 Auto Eval:
 
