@@ -82,7 +82,7 @@ Auto Eval: R1/R2/RSU4 F1
 
 **AutoMeta: ranking and filtering not needed; proposition extraction (plus evidence?), more coarse level clustering**
 
-# DecSum (Greedy, with fine-tuned Longformer predictor)
+# DecSum (greedy extraction, with fine-tuned Longformer predictor)
 Leveraging a supervised decision model for extractive decision-focused summarization
 
 Problem formation: select X_tilde from X to support decision y. Training set {(X_i, y_i)}
@@ -107,3 +107,4 @@ Auto Eval: (f(X_tilde) - f(X))^2, W(Y_hat_X_tilde, Y_hat_X), SUM-QE (BERT-based)
 **AutoMeta: can use f(X_tilde) - f(X) as an evaluation metric for decision faithfulness**
 
 # Aspect-Controllable
+Eval: 
